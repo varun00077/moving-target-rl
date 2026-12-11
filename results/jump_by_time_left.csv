@@ -1,0 +1,9 @@
+variant,steps_left_bin,final_cm,success,n
+a_moving,15-25 steps (0.3-0.5 s),8.76,0.14,108
+a_moving,26-40 steps (0.5-0.8 s),7.4,0.21,192
+b_vel,15-25 steps (0.3-0.5 s),9.25,0.06,108
+b_vel,26-40 steps (0.5-0.8 s),8.68,0.2,192
+baseline,15-25 steps (0.3-0.5 s),15.76,0.06,108
+baseline,26-40 steps (0.5-0.8 s),8.75,0.19,192
+c_gru,15-25 steps (0.3-0.5 s),8.61,0.13,108
+c_gru,26-40 steps (0.5-0.8 s),8.06,0.29,192
